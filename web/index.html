@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>桌面机器人</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="stage" aria-label="舞台">
+        <div id="pet"></div>
+        <p id="bubble" hidden></p>
+      </section>
+      <form id="card">
+        <h1>桌面机器人</h1>
+        <label>
+          名字
+          <input id="name" name="name" autocomplete="off" />
+        </label>
+        <label>
+          外形
+          <input id="description" name="description" placeholder="短发、圆眼镜、蓝色围巾" autocomplete="off" />
+        </label>
+        <label>
+          性格
+          <select id="personality" name="personality">
+            <option>活泼</option>
+            <option>安静</option>
+            <option>毒舌</option>
+          </select>
+        </label>
+        <button type="submit">保存</button>
+        <p id="heard"></p>
+        <p id="status" role="status"></p>
+      </form>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
